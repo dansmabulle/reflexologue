@@ -8,15 +8,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
   <link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/event.html">
 
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
@@ -25,13 +31,14 @@
         <a href="tarifs.html">Tarifs</a>
         <a href="temoignages.html">Témoignages</a>
         <a href="faq.html">FAQ</a>
-        <a href="event.html" class="active">Événements</a>
+        <a href="event.html" class="active" aria-current="page">Événements</a>
         <a href="galerie.html">Galerie</a>
-		<a href="just.html">Ateliers</a>
+        <a href="just.html">Ateliers</a>
         <a href="contact.html">Contact</a>
       </div>
     </div>
   </nav>
+</header>
   
     <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -40,14 +47,14 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
     <div class="container">
 
       <div class="block faq-item">
         <div class="faq-question"><strong>📅 Événements à venir</strong>
           <div class="faq-answer">
             <p class="center"><strong>Journée Bien-être</strong></p>
-            <div class="center"><img src="asset/img/event_avenir2.jpg" alt="Atelier relaxation" class="img-fluid" style="width:300px;border-radius:12px;margin-top:1rem"></div>
+            <div class="center"><img src="asset/img/event_avenir2.jpg" alt="Atelier relaxation" class="img-fluid" style="width:300px;border-radius:12px;margin-top:1rem" loading="lazy" decoding="async"></div>
             <p>Bloquez dès maintenant vos agendas : prochaine “Journée Bien-Être” les 3 et 4 avril 2026 au camping de l’Île Mouchette à Ancenis…</p>
           </div>
         </div>
@@ -59,12 +66,12 @@
           <div class="faq-answer">
             <p>Voici quelques souvenirs de nos moments partagés :</p>
             <div class="gallery small">
-              <img src="asset/img/event_passe1.png" alt="Événement passé 1">
+              <img src="asset/img/event_passe1.png" alt="Événement passé 1" loading="lazy" decoding="async">
             </div>
             <p>✨Pour la journée de la femme le 8 mars✨ — Dans ma bulle a été présente au salon L'coiff de la Pommeraye pour un temps découverte réflexologie palmaire… </p>
 
             <div class="gallery small">
-              <img src="asset/img/event_avenir1.jpeg" alt="Événement passé 2">
+              <img src="asset/img/event_avenir1.jpeg" alt="Événement passé 2" loading="lazy" decoding="async">
             </div>
             <p>✨Pour le 5 septembre✨ — Katy conseillère Just & Moi même Dans ma bulle ont été présente au camping de l’Île Mouchette à Ancenis pour une journée bien-être, découverte des produits Just et de la réfléxologie </p>
           </div>
@@ -74,18 +81,19 @@
     </div>
   </main>
 
-<footer>
-  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+<!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
   <div class="social-links">
-    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener"> Facebook</a>
-    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener"> Instagram</a>
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
   </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
 </footer>
-
 <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
    class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
 
 <script src="asset/js/app.js"></script>
 </body>
 </html>
-

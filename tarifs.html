@@ -8,28 +8,36 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
+  <link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/tarifs.html">
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
         <a href="reflexologie.html">Réflexologie</a>
         <a href="apropos.html">À propos</a>
-        <a href="tarifs.html" class="active">Tarifs</a>
+        <a href="tarifs.html" class="active" aria-current="page">Tarifs</a>
         <a href="temoignages.html">Témoignages</a>
         <a href="faq.html">FAQ</a>
         <a href="event.html">Événements</a>
         <a href="galerie.html">Galerie</a>
-		<a href="just.html">Ateliers</a>
+        <a href="just.html">Ateliers</a>
         <a href="contact.html">Contact</a>
       </div>
     </div>
   </nav>
+</header>
   
     <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -38,28 +46,40 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
     <div class="container">
             <div class="block" id="tarifs">
         <div class="block-header"><span class="dot"></span><h2>Forfaits</h2></div>
         <div class="tarif-grid">
           <div class="tarif-item">
-            <img src="asset/img/tarif_pied.jpeg" alt="Plantaire 1h30">
+            <img src="asset/img/tarif1h30.jpg" alt="Plantaire 1h30" loading="lazy" decoding="async">
             <strong>1ʳᵉ séance 1h30</strong>
-            <div class="tarif-price">55 €</div>
+            <div class="tarif-price">60 €</div>
             <div class="tarif-desc">Après un temps d'échange, profitez d'un soin en profondeur pour apaiser durablement votre corps et votre esprit.</div>
           </div>
           <div class="tarif-item">
-            <img src="asset/img/tarif_pied2.jpeg" alt="Plantaire 1h">
+            <img src="asset/img/tarif1h.png" alt="Plantaire 1h" loading="lazy" decoding="async">
             <strong>Plantaire/Palmaire 1h</strong>
-            <div class="tarif-price">45 €</div>
+            <div class="tarif-price">50 €</div>
             <div class="tarif-desc">Séance de suivi – Pour entretenir l’équilibre énergétique et émotionnel.</div>
           </div>
           <div class="tarif-item">
-            <img src="asset/img/tarif_main.jpeg" alt="Palmaire 1h">
-            <strong>Enfants 1h</strong>
+            <img src="asset/img/tarifenfant.png" alt="Enfants 1h" loading="lazy" decoding="async">
+            <strong>Consultation enfant</strong>
             <div class="tarif-price">45 €</div>
-            <div class="tarif-desc">Séance de suivi – Un moment de suivi tout doux, agréable et facile pour tout le monde, même pour les plus sensibles.</div>
+            <div class="tarif-desc">Séance de réfléxologie plantaire ou palmaire adaptée à l'enfant.</div>
+          </div>
+          <div class="tarif-item">
+            <img src="asset/img/tarifbol.png" alt="Enfants 1h" loading="lazy" decoding="async">
+            <strong>Massage Bol Kansu 45min</strong>
+            <div class="tarif-price">50 €</div>
+            <div class="tarif-desc">Soin des pieds avec le bon Kansu.</div>
+          </div>
+          <div class="tarif-item">
+            <img src="asset/img/tarifrituel.png" alt="Enfants 1h" loading="lazy" decoding="async">
+            <strong>Rituel d'ancrage 1h30</strong>
+            <div class="tarif-price">70 €</div>
+            <div class="tarif-desc">Soin complet associant une séance de réflésologie (45min) et un massage au bol Kansu (45min).</div>
           </div>
         </div>
       </div>
@@ -100,8 +120,8 @@
 
     <!-- IMAGES -->
     <div class="cadeau-images">
-      <img src="asset/img/cartecadeau1.jpg" alt="Carte cadeau 1" class="cadeau-img">
-      <img src="asset/img/cartecadeau2.jpg" alt="Carte cadeau 2" class="cadeau-img tilted">
+      <img src="asset/img/cartecadeau1.jpg" alt="Carte cadeau 1" class="cadeau-img" loading="lazy" decoding="async">
+      <img src="asset/img/cartecadeau2.jpg" alt="Carte cadeau 2" class="cadeau-img tilted" loading="lazy" decoding="async">
     </div>
 
   </div>
@@ -111,14 +131,16 @@
     </div>
   </main>
 
-<footer>
-  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+<!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
   <div class="social-links">
-    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener"> Facebook</a>
-    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener"> Instagram</a>
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
   </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
 </footer>
-
 <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
    class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
 

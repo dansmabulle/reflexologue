@@ -8,14 +8,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
   <link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/just.html">
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
@@ -26,11 +32,12 @@
         <a href="faq.html">FAQ</a>
         <a href="event.html">Événements</a>
         <a href="galerie.html">Galerie</a>
-        <a href="just.html" class="active">Ateliers</a>
+        <a href="just.html" class="active" aria-current="page">Ateliers</a>
         <a href="contact.html">Contact</a>
       </div>
     </div>
   </nav>
+</header>
   
   <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -39,7 +46,7 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
 	<div class="container">
   
         <!-- ATELIERS AUTO-MASSAGES -->
@@ -55,7 +62,7 @@
           <!-- Atelier Stress -->
           <div class="tarif-item">
             <!-- Remplace l'image par ta photo quand tu l'auras -->
-            <img src="asset/img/stress.jpg" alt="Atelier auto-massage spécial stress">
+            <img src="asset/img/stress.jpg" alt="Atelier auto-massage spécial stress" loading="lazy" decoding="async">
             <strong>Stress</strong>
             <div class="tarif-desc">
               Des gestes doux pour relâcher les tensions, calmer le mental et retrouver plus de sérénité au quotidien.
@@ -65,7 +72,7 @@
           <!-- Atelier Sommeil -->
           <div class="tarif-item">
             <!-- Remplace l'image par ta photo quand tu l'auras -->
-            <img src="asset/img/sommeil.png" alt="Atelier auto-massage spécial sommeil">
+            <img src="asset/img/sommeil.png" alt="Atelier auto-massage spécial sommeil" loading="lazy" decoding="async">
             <strong>Sommeil</strong>
             <div class="tarif-desc">
               Un rituel du soir pour préparer le corps et l’esprit au repos, faciliter l’endormissement et un sommeil plus profond.
@@ -75,7 +82,7 @@
           <!-- Atelier Immunité -->
           <div class="tarif-item">
             <!-- Remplace l'image par ta photo quand tu l'auras -->
-            <img src="asset/img/immunite.jpg" alt="Atelier auto-massage spécial immunité">
+            <img src="asset/img/immunite.jpg" alt="Atelier auto-massage spécial immunité" loading="lazy" decoding="async">
             <strong>Immunité</strong>
             <div class="tarif-desc">
               Des points clés pour soutenir les défenses naturelles, surtout en périodes de fatigue ou de changements de saison.
@@ -132,8 +139,8 @@
           </div>
           <div>
             <div class="cadeau-images">
-			  <img src="asset/img/just3.jpg" alt="Produits Just - présentation 1" class="cadeau-img cadeau-img--just">
-			  <img src="asset/img/just4.jpg" alt="Produits Just - présentation 2" class="cadeau-img tilted cadeau-img--just">
+			  <img src="asset/img/just3.jpg" alt="Produits Just - présentation 1" class="cadeau-img cadeau-img--just" loading="lazy" decoding="async">
+			  <img src="asset/img/just4.jpg" alt="Produits Just - présentation 2" class="cadeau-img tilted cadeau-img--just" loading="lazy" decoding="async">
 			</div>
           </div>
         </div>
@@ -142,17 +149,18 @@
     </div>
   </main>
 
-  <footer>
-    <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
-    <div class="social-links">
-      <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">📷 Instagram</a>
-      <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">💜 Facebook</a>
-    </div>
-  </footer>
-
-  <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire" class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
+  <!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
+  <div class="social-links">
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
+  </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+</footer>
+<a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
+   class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
   <script src="asset/js/app.js"></script>
 </body>
 </html>
-
-

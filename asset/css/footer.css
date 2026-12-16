@@ -1,0 +1,49 @@
+/* Footer et bouton de réservation communs – conserver les liens ici. */
+.site-footer{
+  background:linear-gradient(to bottom,#ffffff 0%,#f6eaff 40%,#e6d0ff 75%,#efc7d5 100%);
+  padding:2rem 1rem;
+  text-align:center;
+}
+.site-footer p{margin:0;color:#4a2c5e;font-size:.95rem}
+.site-footer .copyright{margin-top:.9rem}
+.social-links{
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin:.5rem 0 0;
+}
+.social-links a{
+  background-color:var(--lavande);
+  color:#4a2c5e;
+  text-decoration:none;
+  font-weight:bold;
+  padding:.5rem 1rem;
+  border-radius:20px;
+}
+.social-links a:focus-visible,
+.rdv-button-fixed:focus-visible{
+  outline:3px solid var(--violet);
+  outline-offset:3px;
+}
+.rdv-button-fixed{
+  position:fixed;
+  right:16px;
+  bottom:16px;
+  background:var(--lavande);
+  color:#4a2c5e;
+  padding:.8rem 1.2rem;
+  border-radius:30px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 4px 10px rgba(0,0,0,.2);
+  z-index:999;
+  font-size:1rem;
+  max-width:90vw;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+@media(max-width:400px){
+  .rdv-button-fixed{font-size:.92rem;padding:.65rem 1rem;right:12px;bottom:12px}
+}

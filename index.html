@@ -1,11 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-	<!-- REDIRECTION DEFINITIVE VERS LE NOUVEAU DOMAINE -->
-<link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/">
-
-
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 	 <!-- SEO principal -->
 	<meta name="description" content="Réflexologie plantaire et palmaire à Mauges-sur-Loire. Séances bien-être, détente, accompagnement émotionnel et énergétique. Dans ma bulle – Stéphanie Rabut.">
@@ -17,17 +13,14 @@
 	<!-- Open Graph : partage Facebook / Instagram -->
 	<meta property="og:title" content="Dans ma Bulle – Réflexologie à Mauges-sur-Loire">
 	<meta property="og:description" content="Séances de réflexologie plantaire et palmaire pour apaiser, recentrer et harmoniser le corps.">
-	<meta property="og:image" content="https://dansmabulle.fr/asset/img/logo.png">
+	<meta property="og:image" content="https://www.dansmabulle-reflexologue.fr/asset/img/logo.png">
 	<meta property="og:type" content="website">
-	<meta property="og:url" content="https://dansmabulle.fr">
+	<meta property="og:url" content="https://www.dansmabulle-reflexologue.fr/">
 
 	<!-- Twitter Card -->
 	<meta name="twitter:card" content="summary_large_image">
 
-	<!-- Mobile responsive -->
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-	<!-- Accessibilité / langue -->
+<!-- Accessibilité / langue -->
 	<meta name="language" content="fr">
 	<meta name="theme-color" content="#9266cc">
 
@@ -38,16 +31,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
 </head>
 <body>
 
  <!-- NAV TOUJOURS EN HAUT -->
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
-        <a href="index.html" class="active">Accueil</a>
+        <a href="index.html" class="active" aria-current="page">Accueil</a>
         <a href="presentation.html">Présentation</a>
         <a href="reflexologie.html">Réflexologie</a>
         <a href="apropos.html">À propos</a>
@@ -56,11 +55,12 @@
         <a href="faq.html">FAQ</a>
         <a href="event.html">Événements</a>
         <a href="galerie.html">Galerie</a>
-		<a href="just.html">Ateliers</a>
+        <a href="just.html">Ateliers</a>
         <a href="contact.html">Contact</a>
       </div>
     </div>
   </nav>
+</header>
 
   <!-- NOUVEAU HERO ACCUEIL AVEC L’IMAGE -->
   <!-- HERO ACCUEIL VERSION "MAQUETTE" -->
@@ -95,13 +95,13 @@
 
 
   
-    <main>
+    <main id="main-content">
     <!-- 2 teasers propres : pas de contenu dupliqué -->
      <div class="block">
   <div class="grid grid-2">
     <!-- IMAGE À GAUCHE -->
     <div class="media">
-      <img src="asset/img/bougie.jpeg" alt="Stéphanie Rabut" class="img-rounded shadow" style="width:85%;max-width:420px;margin:auto;display:block" />
+      <img src="asset/img/bougie.jpeg" alt="Stéphanie Rabut" class="img-rounded shadow" style="width:85%;max-width:420px;margin:auto;display:block" loading="lazy" decoding="async">
     </div>
 
     <!-- TEXTE À DROITE -->
@@ -127,12 +127,12 @@
             <a class="btn btn-link" href="reflexologie.html">Découvrir →</a>
           </div>
 		  <div class="media order-mobile-last">
-            <img src="asset/img/reflexologie.jpeg" alt="Réflexologie" class="img-rounded shadow" style="width:85%;max-width:420px;margin:auto;display:block" />
+            <img src="asset/img/reflexologie.jpeg" alt="Réflexologie" class="img-rounded shadow" style="width:85%;max-width:420px;margin:auto;display:block" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
 	  
-	  <main class="section">
+	  <section class="section">
 		<div class="container">
 		   <div class="block">
 			<div class="block-header">
@@ -142,26 +142,25 @@
 			<p class="center"><a class="button" href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire" target="_blank" rel="noopener">Prendre rendez-vous</a></p>
 		  </div>
 		</div>
-	</main>
+	</section>
   
 
 
-  <footer>
-    <p>Suivez-moi sur les réseaux :</p>
-    <div class="social-links">
-      <a href="https://www.facebook.com/people/DANS-MA-BULLE/61568512797142/#" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
-    </div>
-    <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
-  </footer>
+  </main>
 
-  <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire" class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
+  <!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
+  <div class="social-links">
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
+  </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+</footer>
+<a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
+   class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
 
   <script src="asset/js/app.js"></script>
 </body>
 </html>
-
-
-
-

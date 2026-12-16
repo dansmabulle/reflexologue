@@ -172,61 +172,6 @@ body{
   background:linear-gradient(90deg,var(--lavande),var(--violet));
 }
 
-/* ---------- NAV ---------- */
-
-
-.nav-container{
-  width: 100%;
-  padding: 0.75rem 2rem;
-  display: flex;
-  align-items: center;
-}
-
-
-.nav-logo{
-  font-weight: bold;
-  color: #4a2c5e;
-  font-family: 'Playfair Display', serif;
-  font-size: 0.95rem;
-  flex-shrink: 0;      /* ne rétrécit pas */
-  margin-right: 2rem;  /* petit espace avec les liens */
-}
-
-.nav-toggle{
-  display: none;
-  background: transparent;
-  border: 0;
-  font-size: 1.8rem;
-  cursor: pointer;
-}
-
-.nav-links{
-  display:flex;
-  justify-content:center;
-  flex:1;          /* prend tout l'espace à droite du mot Menu */
-  gap:1.8rem;
-  white-space:nowrap;
-}
-
-
-.nav-links a{
-  text-decoration: none;
-  color: #4a2c5e;
-  font-family: 'Playfair Display', serif;
-  font-weight: 500;
-  font-size: 1rem;
-  letter-spacing: 0.3px;
-  padding: .35rem .6rem;
-  border-radius: 10px;
-  transition: background 0.3s, color 0.3s;
-}
-
-.nav-links a:hover,
-.nav-links a.active{
-  background: var(--violet-50);
-}
-
-
 /* ---------- CONTENU / BLOCS ---------- */
 .section{padding:3rem 1rem}
 .container{max-width:1000px;margin:0 auto}
@@ -733,9 +678,9 @@ p{font-size:1.1rem;line-height:1.65;margin:0 0 1rem}
   .faq-timeline .faq-item{width:100%}
   .faq-timeline .faq-item::after{display:none}
 }
-.faq-question strong{cursor:pointer}
-.faq-answer{display:none;margin-top:.5rem}
-.faq-question:hover .faq-answer{display:block}
+.faq-question summary{cursor:pointer;font-weight:bold}
+.faq-question summary:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.faq-answer{display:block;margin-top:.5rem}
 
 /* galerie */
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
@@ -747,6 +692,8 @@ p{font-size:1.1rem;line-height:1.65;margin:0 0 1rem}
 
 /* MAP + bouton principal */
 .location-map{text-align:center;margin:1.5rem 0}
+.location-map-image{width:100%;max-width:420px}
+.contact-info{margin-top:1.2rem;overflow-wrap:anywhere}
 .button{
   background-color:var(--violet);color:#fff;padding:.85rem 1.4rem;border-radius:30px;
   text-decoration:none;font-weight:bold;display:inline-block
@@ -761,92 +708,27 @@ p{font-size:1.1rem;line-height:1.65;margin:0 0 1rem}
 .benefit-card strong{color:#4a2c5e}
 
 
-/* ---------- FOOTER DÉGRADÉ (même style que le haut) ---------- */
-footer{
-  background: linear-gradient(
-    to bottom,         /* du haut vers le bas */
-    #ffffff 0%,        /* blanc en haut */
-    #f6eaff 40%,       /* très clair */
-    #e6d0ff 75%,       /* lilas */
-    #efc7d5 100%       /* rose en bas */
-  );
-  padding: 2rem 1rem;
-  text-align: center;
-}
-
-footer p{
-  margin: 0;
-  color: #4a2c5e;
-  font-size: 0.95rem;
-}
-
-
-
-
-.social-links{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin:.5rem 0 0}
-.social-links a{
-  background-color:var(--lavande);color:#4a2c5e;text-decoration:none;font-weight:bold;
-  padding:.5rem 1rem;border-radius:20px
-}
-.social-links {
-  display:flex;
-  gap:1rem;
-  justify-content:center;
-  flex-wrap:wrap;
-  margin:.5rem 0 0;
-}
-.social-links a {
-  background-color: var(--lavande);
-  color:#4a2c5e;
-  text-decoration:none;
-  font-weight:bold;
-  padding:.5rem 1rem;
-  border-radius:20px;
-}
-
-
-/* BOUTON FIXE RDV */
-.rdv-button-fixed{
-  position:fixed;right:16px;bottom:16px;
-  background:var(--lavande);color:#fff;padding:.8rem 1.2rem;border-radius:30px;
-  font-weight:bold;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,.2);z-index:999;
-  font-size:1rem;max-width:90vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
-}
-
-
-/* Rééquilibrage horizontal du menu sur grand écran */
-@media (min-width: 900px){
-  .nav-links{
-    margin-left: -40px; /* ajuste le décalage à gauche */
-  }
-}
-
-
-
-@media (max-width:400px){
-  .rdv-button-fixed{font-size:.92rem;padding:.65rem 1rem;right:12px;bottom:12px}
-}
-
-/* RESPONSIVE NAV */
-@media (max-width:900px){
-  .logo-flottant{width:420px}
-}
-@media (max-width:768px){
-  .nav-toggle{display:block}
-  .nav-links{display:none;flex-direction:column;flex-wrap: wrap;justify-content: center;width:100%;margin-top:.75rem;gap:.5rem}
-  .nav-links.active{display:flex}
-  .nav-links a{background:var(--violet-50)}
-  .hero{padding-top:9.5rem}
+/* ---------- ADAPTATION DES ÉCRANS ÉTROITS ---------- */
+@media (max-width: 768px){
+  /* Les autres pages conservent l'espace prévu pour leur grand logo. */
+  .hero{padding:9.5rem 1rem 4rem}
+  /* L'accueil utilise un logo intégré : pas besoin de cette grande marge. */
+  .hero-home{padding:5rem 1rem 3rem}
   .logo-flottant{width:320px}
 }
 
-/* ===== FORCE TARIFS : 1ère carte plus petite ===== */
-.tarif-grid .tarif-item:nth-child(1) img{
-  width: 70% !important;
-  max-width: 220px !important;
-  height: auto !important;
-  margin: 0 auto 1rem !important;
-  display: block !important;
+/* Grilles fluides : aucune carte ne force un débordement sur petit écran. */
+.tarif-grid{
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
+}
+.card-row{
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+}
+img{max-width:100%;height:auto}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .hero-home{animation:none}
+  .gallery img,.paiement-card{transition:none}
 }
 
 /* ===== FORCE GALERIE : agrandir uniquement certaines étapes ===== */

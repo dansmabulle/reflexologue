@@ -1,20 +1,33 @@
-function toggleMenu() {
-  document.getElementById("navLinks").classList.toggle("active");
-}
-
+// Navigation commune à toutes les pages.
 document.addEventListener("DOMContentLoaded", () => {
-  // Fermer le menu mobile quand on clique sur un lien
-  const navLinks = document.querySelectorAll("#navLinks a");
-  navLinks.forEach(link => {
-    link.addEventListener("click", () => {
-      document.getElementById("navLinks").classList.remove("active");
-    });
+  const toggle = document.querySelector(".nav-toggle");
+  const navLinks = document.getElementById("navLinks");
+
+  if (!toggle || !navLinks) return;
+
+  function setMenuOpen(open) {
+    navLinks.classList.toggle("active", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    toggle.querySelector("span").textContent = open ? "✕" : "☰";
+  }
+
+  toggle.addEventListener("click", () => {
+    setMenuOpen(toggle.getAttribute("aria-expanded") !== "true");
   });
 
-  // Activer le lien courant
-  const current = window.location.pathname.split("/").pop() || "index.html";
-  navLinks.forEach(a => {
-    const href = a.getAttribute("href");
-    if (href === current) a.classList.add("active");
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenuOpen(false));
   });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      toggle.focus();
+    }
+  });
+
+  // Un passage du mode compact au mode large ne laisse pas le menu ouvert.
+  const wideScreen = window.matchMedia("(min-width: 1501px)");
+  wideScreen.addEventListener("change", () => setMenuOpen(false));
 });

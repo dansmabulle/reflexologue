@@ -8,15 +8,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
 	<link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/contact.html">
 
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
@@ -27,11 +33,12 @@
         <a href="faq.html">FAQ</a>
         <a href="event.html">Événements</a>
         <a href="galerie.html">Galerie</a>
-		<a href="just.html">Ateliers</a>
-        <a href="contact.html" class="active">Contact</a>
+        <a href="just.html">Ateliers</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
       </div>
     </div>
   </nav>
+</header>
   
     <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -40,7 +47,7 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
     <div class="container">
 
       <div class="block center">
@@ -54,7 +61,7 @@
 			<a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">💜 Facebook</a>
 		  </div>
 
-		  <div style="margin-top: 1.2rem;">
+		  <div class="contact-info">
 			<p style="margin: 0.4rem 0; font-size: 1.15rem;">
 			  <strong>Téléphone :</strong> 06 07 01 47 26
 			</p>
@@ -71,7 +78,7 @@
         <div class="block-header"><span class="dot"></span><h2>Plan d’accès</h2></div>
         <div class="location-map">
           <a href="https://www.google.com/maps/place/DANS+MA+BULLE.+R%C3%A9flexologie/@47.3846761,-1.0308996,17z/data=!3m1!4b1!4m6!3m5!1s0x8ed4c3034a9eb5b:0x9377b5e8bb694037!8m2!3d47.3846761!4d-1.0283247!16s%2Fg%2F11wpb4wc9f" target="_blank" rel="noopener">
-            <img src="asset/img/localisation.jpg" alt="Carte Accès" class="img-fluid" style="max-width:420px">
+            <img src="asset/img/localisation.jpg" alt="Carte Accès" class="img-fluid location-map-image" loading="lazy" decoding="async">
           </a>
         </div>
         <p class="center"><a class="button" href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire" target="_blank" rel="noopener">Prendre rendez-vous</a></p>
@@ -80,10 +87,18 @@
     </div>
   </main>
 
-  <footer><p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p></footer>
-  <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire" class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
+  <!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
+  <div class="social-links">
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
+  </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+</footer>
+<a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
+   class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
   <script src="asset/js/app.js"></script>
 </body>
 </html>
-
-

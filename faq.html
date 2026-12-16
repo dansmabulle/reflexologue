@@ -8,14 +8,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
   <link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/faq.html">
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
@@ -23,14 +29,15 @@
         <a href="apropos.html">À propos</a>
         <a href="tarifs.html">Tarifs</a>
         <a href="temoignages.html">Témoignages</a>
-        <a href="faq.html" class="active">FAQ</a>
+        <a href="faq.html" class="active" aria-current="page">FAQ</a>
         <a href="event.html">Événements</a>
         <a href="galerie.html">Galerie</a>
-		<a href="just.html">Ateliers</a>
+        <a href="just.html">Ateliers</a>
         <a href="contact.html">Contact</a>
       </div>
     </div>
   </nav>
+</header>
 
   <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -39,46 +46,52 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
     <div class="container">
       <div class="faq-timeline">
 
         <div class="faq-item">
-          <div class="faq-question"><strong>Est-ce que la réflexologie fait mal ?</strong>
+          <details class="faq-question">
+            <summary>Est-ce que la réflexologie fait mal ?</summary>
             <p class="faq-answer">La réflexologie n'est pas censée faire mal, mais il arrive que certaines zones soient sensibles, surtout si elles correspondent à un déséquilibre ou une tension dans le corps. Cette sensibilité est généralement passagère et indique simplement une zone à rééquilibrer. Mon toucher reste adapté, respectueux et doux, en fonction de votre sensibilité.</p>
-          </div>
+          </details>
         </div>
 
         <div class="faq-item">
-          <div class="faq-question"><strong>Quand ressent-on les effets de la réflexologie ?</strong>
+          <details class="faq-question">
+            <summary>Quand ressent-on les effets de la réflexologie ?</summary>
             <p class="faq-answer">Certains ressentent des effets immédiatement (détente, somnolence, regain d’énergie). Dans les jours qui suivent : élimination plus active, émotions plus présentes, sommeil plus réparateur. Pour des troubles chroniques, prévoir 3 à 5 séances.</p>
-          </div>
+          </details>
         </div>
 
         <div class="faq-item">
-          <div class="faq-question"><strong>Quels effets après une séance ?</strong>
+          <details class="faq-question">
+            <summary>Quels effets après une séance ?</summary>
             <p class="faq-answer">Détente profonde, fatigue passagère, sommeil amélioré, réactions physiques légères (élimination), libération émotionnelle. Effets naturels et temporaires.</p>
-          </div>
+          </details>
         </div>
 
         <div class="faq-item">
-          <div class="faq-question"><strong>La réflexologie pour les enfants ?</strong>
+          <details class="faq-question">
+            <summary>La réflexologie pour les enfants ?</summary>
             <p class="faq-answer">Oui, méthode douce adaptée à l’âge. Utile pour coliques/troubles digestifs, sommeil, anxiété, concentration, douleurs de croissance, immunité. Ne remplace pas un suivi médical.</p>
-          </div>
+          </details>
         </div>
 
       </div>
     </div>
   </main>
 
-<footer>
-  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+<!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
   <div class="social-links">
-    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener"> Facebook</a>
-    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener"> Instagram</a>
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
   </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
 </footer>
-
 <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
    class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
 

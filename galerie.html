@@ -8,15 +8,21 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
   <link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/galerie.html">
 
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
         <a href="presentation.html">Présentation</a>
@@ -26,12 +32,13 @@
         <a href="temoignages.html">Témoignages</a>
         <a href="faq.html">FAQ</a>
         <a href="event.html">Événements</a>
-        <a href="galerie.html" class="active">Galerie</a>
+        <a href="galerie.html" class="active" aria-current="page">Galerie</a>
         <a href="just.html">Ateliers</a>
         <a href="contact.html">Contact</a>
       </div>
     </div>
   </nav>
+</header>
   
   <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -40,7 +47,7 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
     <div class="container">
       <div class="block">
 
@@ -71,7 +78,7 @@
           <div class="gallery-step reverse step-1">
             <div class="gallery-content">
               <div class="gallery-media">
-                <img src="asset/img/galerie1.jpg" alt="Entrée du cabinet Dans ma bulle">
+                <img src="asset/img/galerie1.jpg" alt="Entrée du cabinet Dans ma bulle" loading="lazy" decoding="async">
               </div>
               <div class="gallery-text">
                 <h3>1. À l’extérieur</h3>
@@ -87,7 +94,7 @@
           <div class="gallery-step step-2">
             <div class="gallery-content">
               <div class="gallery-media">
-                <img src="asset/img/accueil.jpg" alt="Couloir et salle d’attente du cabinet">
+                <img src="asset/img/accueil.jpg" alt="Couloir et salle d’attente du cabinet" loading="lazy" decoding="async">
               </div>
               <div class="gallery-text">
                 <h3>2. L’accueil</h3>
@@ -103,7 +110,7 @@
           <div class="gallery-step reverse step-3">
             <div class="gallery-content">
               <div class="gallery-media">
-                <img src="asset/img/galerie3.jpg" alt="Bureau de consultation lumineux">
+                <img src="asset/img/galerie3.jpg" alt="Bureau de consultation lumineux" loading="lazy" decoding="async">
               </div>
               <div class="gallery-text">
                 <h3>3. Le cabinet de consultation</h3>
@@ -119,7 +126,7 @@
           <div class="gallery-step reverse step-4">
             <div class="gallery-content">
               <div class="gallery-media">
-                <img src="asset/img/galerie4.jpg" alt="Fauteuil de détente dans le cabinet">
+                <img src="asset/img/galerie4.jpg" alt="Fauteuil de détente dans le cabinet" loading="lazy" decoding="async">
               </div>
               <div class="gallery-text">
                 <h3>4. Un coin pour se poser</h3>
@@ -135,7 +142,7 @@
           <div class="gallery-step step-5">
             <div class="gallery-content">
               <div class="gallery-media">
-                <img src="asset/img/galerie5.jpg" alt="Bougie et produits de soin Just">
+                <img src="asset/img/galerie5.jpg" alt="Bougie et produits de soin Just" loading="lazy" decoding="async">
               </div>
               <div class="gallery-text">
                 <h3>5. Les petites attentions</h3>
@@ -151,7 +158,7 @@
           <div class="gallery-step reverse step-6">
             <div class="gallery-content">
               <div class="gallery-media">
-                <img src="asset/img/galeriepied.jpg" alt="Séance de réflexologie plantaire">
+                <img src="asset/img/galeriepied.jpg" alt="Séance de réflexologie plantaire" loading="lazy" decoding="async">
               </div>
               <div class="gallery-text">
                 <h3>6. Réflexologie plantaire</h3>
@@ -170,19 +177,19 @@
     </div>
   </main>
 
-  <footer>
-    <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
-    <div class="social-links">
-      <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener"> Facebook</a>
-      <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener"> Instagram</a>
-    </div>
-  </footer>
-
-  <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
-     class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
+  <!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
+  <div class="social-links">
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
+  </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+</footer>
+<a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
+   class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
 
   <script src="asset/js/app.js"></script>
 </body>
 </html>
-
-

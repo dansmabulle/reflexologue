@@ -8,18 +8,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="asset/css/style.css">
+  <link rel="stylesheet" href="asset/css/header.css">
+  <link rel="stylesheet" href="asset/css/footer.css">
   <link rel="canonical" href="https://www.dansmabulle-reflexologue.fr/presentation.html">
 
 </head>
 <body>
 
-  <nav class="site-nav">
+  <!-- Navigation commune : modifier ici pour toutes les pages -->
+<header class="site-header">
+  <nav class="site-nav" aria-label="Navigation principale">
     <div class="nav-container">
       <div class="nav-logo">Menu</div>
-      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Menu">☰</button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Accueil</a>
-        <a href="presentation.html" class="active">Présentation</a>
+        <a href="presentation.html" class="active" aria-current="page">Présentation</a>
         <a href="reflexologie.html">Réflexologie</a>
         <a href="apropos.html">À propos</a>
         <a href="tarifs.html">Tarifs</a>
@@ -32,6 +38,7 @@
       </div>
     </div>
   </nav>
+</header>
 
   <header class="hero">
     <img src="asset/img/logo.png" alt="Logo" class="logo-flottant">
@@ -40,7 +47,7 @@
     <div class="rule"></div>
   </header>
 
-  <main class="section">
+  <main class="section" id="main-content">
     <div class="container">
 
       <!-- BLOC 1 : POLAROID + TEXTE (inchangé) -->
@@ -49,7 +56,7 @@
 
           <div class="polaroid-card">
             <div class="polaroid-photo-wrapper">
-              <img src="asset/img/presentation.jpg" alt="Stéphanie Rabut" class="polaroid-photo">
+              <img src="asset/img/presentation.jpg" alt="Stéphanie Rabut" class="polaroid-photo" loading="lazy" decoding="async">
             </div>
             <p class="polaroid-caption">
               Stéphanie Rabut<br>
@@ -96,24 +103,25 @@
             <img src="asset/img/inde.jpg"
                  alt="Voyage en Inde"
                  class="img-fluid"
-                 style="width:65%;max-width:700px">
+                 style="width:65%;max-width:700px" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
   </main>
 
-  <footer>
-    <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
-    <div class="social-links">
-      <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">📷 Instagram</a>
-      <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">💜 Facebook</a>
-    </div>
-  </footer>
-
-  <a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire" class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
+  <!-- Pied de page commun : modifier ici pour toutes les pages -->
+<footer class="site-footer">
+  <p>Suivez-moi sur les réseaux :</p>
+  <div class="social-links">
+    <a href="https://www.facebook.com/p/DANS-MA-BULLE-61568512797142/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://www.instagram.com/dans.ma.bulle.49/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/search?q=dans+ma+bulle+r%C3%A9flexologie" target="_blank" rel="noopener">Page Google</a>
+  </div>
+  <p class="copyright">© 2025 Dans ma bulle – Tous droits réservés.</p>
+</footer>
+<a href="https://prendre-mon-rdv.com/rabut-stephanie-dans-ma-bulle/reflexologue/mauges-sur-loire"
+   class="rdv-button-fixed" target="_blank" rel="noopener">🗓 Prendre RDV</a>
 
   <script src="asset/js/app.js"></script>
 </body>
 </html>
-
-
